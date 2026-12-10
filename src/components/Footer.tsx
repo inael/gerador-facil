@@ -1,17 +1,26 @@
 import Link from "next/link";
 
 const siteLinks = [
-  { name: "CalculaFacil", url: "https://calcula-facil-ckd.pages.dev" },
-  { name: "PDFRapido", url: "https://pdf-rapido.pages.dev" },
-  { name: "SaudeFacil", url: "https://saude-facil.pages.dev" },
-  { name: "QRFacil", url: "https://qr-facil-4qf.pages.dev" },
-  { name: "SenhaSegura", url: "https://senha-segura.pages.dev" },
-  { name: "ConverteFacil", url: "https://converte-facil-cso.pages.dev" },
-  { name: "TextoFacil", url: "https://texto-facil-9h3.pages.dev" },
-  { name: "DataFacil", url: "https://data-facil.pages.dev" },
-  { name: "ValidaFacil", url: "https://valida-facil.pages.dev" },
-  { name: "CoresFacil", url: "https://cores-facil.pages.dev" },
-  { name: "NotaFacil", url: "https://nota-facil.pages.dev" },
+  { name: 'CalculaFacil', url: 'https://calcula-facil-ckd.pages.dev' },
+  { name: 'PDFRapido', url: 'https://pdf-rapido.pages.dev' },
+  { name: 'SaudeFacil', url: 'https://saude-facil.pages.dev' },
+  { name: 'QRFacil', url: 'https://qr-facil-4qf.pages.dev' },
+  { name: 'SenhaSegura', url: 'https://senha-segura.pages.dev' },
+  { name: 'ConverteFacil', url: 'https://converte-facil-cso.pages.dev' },
+  { name: 'TextoFacil', url: 'https://texto-facil-9h3.pages.dev' },
+  { name: 'DataFacil', url: 'https://data-facil.pages.dev' },
+  { name: 'ValidaFacil', url: 'https://valida-facil.pages.dev' },
+  { name: 'CoresFacil', url: 'https://cores-facil.pages.dev' },
+  { name: 'JogosFacil', url: 'https://jogos-facil.pages.dev' },
+  { name: 'DescontoFacil', url: 'https://desconto-facil.pages.dev' },
+  { name: 'MapaFacil', url: 'https://mapa-facil-bym.pages.dev' },
+  { name: 'TimerFacil', url: 'https://timer-facil.pages.dev' },
+  { name: 'AudioFacil', url: 'https://audio-facil.pages.dev' },
+  { name: 'CurriculoFacil', url: 'https://curriculo-facil-36r.pages.dev' },
+  { name: 'SorteioFacil', url: 'https://sorteio-facil.pages.dev' },
+  { name: 'NotaFacil', url: 'https://nota-facil-6q5.pages.dev' },
+  { name: 'ImagemFacil', url: 'https://imagem-facil.pages.dev' },
+  { name: 'LegendaFacil', url: 'https://legenda-facil-kp2vwf7lg-inaels-projects-f2dcb9b7.vercel.app' },
 ];
 
 export default function Footer() {
