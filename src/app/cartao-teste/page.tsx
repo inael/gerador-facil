@@ -60,7 +60,7 @@ export default function CartaoTeste() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Gerador de Cartao de Teste", url: "https://gerador-facil.pages.dev/cartao-teste",
+        name: "Gerador de Cartao de Teste", url: "https://gerador.itbooster.com.br/cartao-teste",
         applicationCategory: "UtilityApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

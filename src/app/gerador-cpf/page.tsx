@@ -53,7 +53,7 @@ export default function GeradorCPF() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Gerador de CPF Online", url: "https://gerador-facil.pages.dev/gerador-cpf",
+        name: "Gerador de CPF Online", url: "https://gerador.itbooster.com.br/gerador-cpf",
         applicationCategory: "UtilityApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

@@ -73,7 +73,7 @@ export default function DadosFicticios() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Gerador de Dados Ficticios", url: "https://gerador-facil.pages.dev/dados-ficticios",
+        name: "Gerador de Dados Ficticios", url: "https://gerador.itbooster.com.br/dados-ficticios",
         applicationCategory: "UtilityApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

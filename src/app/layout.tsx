@@ -13,7 +13,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://gerador-facil.pages.dev"),
+  metadataBase: new URL("https://gerador.itbooster.com.br"),
   title: {
     default: "GeradorFacil - Geradores de Dados Online Gratis para Testes",
     template: "%s | GeradorFacil",
@@ -43,8 +43,8 @@ export const metadata: Metadata = {
     description: "Gere CPF, CNPJ, dados ficticios e mais. 100% gratis e sem cadastro.",
   },
   alternates: {
-    canonical: "https://gerador-facil.pages.dev",
-    languages: { "pt-BR": "https://gerador-facil.pages.dev" },
+    canonical: "https://gerador.itbooster.com.br",
+    languages: { "pt-BR": "https://gerador.itbooster.com.br" },
   },
 };
 
@@ -52,7 +52,7 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "GeradorFacil",
-  url: "https://gerador-facil.pages.dev",
+  url: "https://gerador.itbooster.com.br",
   description: "Ferramentas online gratuitas para gerar dados de teste.",
 };
 

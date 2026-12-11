@@ -109,7 +109,7 @@ export default function DadosJson() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Gerador de Dados JSON", url: "https://gerador-facil.pages.dev/dados-json",
+        name: "Gerador de Dados JSON", url: "https://gerador.itbooster.com.br/dados-json",
         applicationCategory: "UtilityApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

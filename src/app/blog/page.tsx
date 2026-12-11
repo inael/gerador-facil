@@ -14,7 +14,7 @@ export default function Blog() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "Blog",
-        name: "Blog GeradorFacil", url: "https://gerador-facil.pages.dev/blog",
+        name: "Blog GeradorFacil", url: "https://gerador.itbooster.com.br/blog",
         description: "Artigos sobre geracao de dados de teste, privacidade e desenvolvimento de software.",
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">

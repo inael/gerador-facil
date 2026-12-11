@@ -46,7 +46,7 @@ export default function GeradorCNPJ() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Gerador de CNPJ Online", url: "https://gerador-facil.pages.dev/gerador-cnpj",
+        name: "Gerador de CNPJ Online", url: "https://gerador.itbooster.com.br/gerador-cnpj",
         applicationCategory: "UtilityApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />
