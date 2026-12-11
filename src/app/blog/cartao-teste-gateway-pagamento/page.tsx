@@ -66,7 +66,23 @@ export default function ArtigoCartao() {
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Gere cartoes de teste agora</h2>
           <p className="text-gray-600">Use o <Link href="/cartao-teste" className="text-violet-600 hover:underline">Gerador de Cartao de Teste</Link> do GeradorFacil para criar numeros validos para Visa, Mastercard, Amex, Elo e Hipercard. Os numeros sao gerados com o algoritmo de Luhn, garantindo que passarao na validacao do gateway. 100% gratuito e processado no seu navegador.</p>
-        </article>
+        
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://senha-segura.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              SenhaSegura <span className="text-gray-400">- Gerador de senhas</span>
+            </a>
+            <a href="https://valida-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              ValidaFacil <span className="text-gray-400">- Validador de documentos</span>
+            </a>
+            <a href="https://qr-facil-4qf.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              QRFacil <span className="text-gray-400">- Gerador de QR Code</span>
+            </a>
+          </div>
+        </div>
+      </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
           <Link href="/blog/lorem-ipsum-historia-e-alternativas" className="text-violet-600 hover:underline text-sm">← Anterior: Lorem Ipsum</Link>
