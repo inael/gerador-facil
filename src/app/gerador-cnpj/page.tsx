@@ -52,7 +52,7 @@ export default function GeradorCNPJ() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <span className="text-gray-700">Gerador de CNPJ</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Gerador de CNPJ</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Gerador de CNPJ Online Gratis</h1>
         <p className="text-gray-500 mb-6">Gere CNPJs validos com digitos verificadores corretos. Apenas para testes.</p>
@@ -67,14 +67,14 @@ export default function GeradorCNPJ() {
             <input type="checkbox" checked={formatted} onChange={(e) => setFormatted(e.target.checked)} className="rounded" />
             Com formatacao (xx.xxx.xxx/xxxx-xx)
           </label>
-          <button onClick={generate} className="w-full bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={generate} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Gerar CNPJ
           </button>
           {results.length > 0 && (
             <div className="bg-gray-50 rounded-lg p-4">
               <div className="flex justify-between items-center mb-2">
                 <span className="text-sm font-medium">Resultado</span>
-                <button onClick={copy} className="text-xs bg-violet-100 text-violet-700 px-3 py-1 rounded-full hover:bg-violet-200">
+                <button onClick={copy} className="text-xs bg-amber-100 text-amber-700 px-3 py-1 rounded-full hover:bg-amber-200">
                   {copied ? "Copiado!" : "Copiar"}
                 </button>
               </div>
@@ -94,8 +94,8 @@ export default function GeradorCNPJ() {
           <p>Nosso gerador cria CNPJs com digitos verificadores matematicamente corretos, ideais para testar sistemas de cadastro, validadores e fluxos de onboarding em ambientes de desenvolvimento.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/gerador-cpf" className="text-violet-600 hover:underline">Gerador de CPF</Link></li>
-            <li><Link href="/dados-ficticios" className="text-violet-600 hover:underline">Dados Ficticios</Link></li>
+            <li><Link href="/gerador-cpf" className="text-amber-600 hover:underline">Gerador de CPF</Link></li>
+            <li><Link href="/dados-ficticios" className="text-amber-600 hover:underline">Dados Ficticios</Link></li>
           </ul>
         </section>
       </div>

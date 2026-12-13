@@ -12,7 +12,7 @@ export default function ArtigoCartao() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <Link href="/blog" className="hover:text-violet-600">Blog</Link> &gt; <span className="text-gray-700">Cartao de Teste</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">Cartao de Teste</span>
         </nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">20/11/2026</time>
@@ -53,7 +53,7 @@ export default function ArtigoCartao() {
           </ul>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">CVV e data de validade em testes</h2>
-          <p className="text-gray-600">Alem do numero do cartao, voce precisa de CVV e data de validade para testes. Na maioria dos gateways, qualquer CVV de 3 digitos (ou 4 para Amex) e qualquer data futura funcionam em modo sandbox. O nosso <Link href="/cartao-teste" className="text-violet-600 hover:underline">gerador de cartao de teste</Link> ja fornece esses dados automaticamente.</p>
+          <p className="text-gray-600">Alem do numero do cartao, voce precisa de CVV e data de validade para testes. Na maioria dos gateways, qualquer CVV de 3 digitos (ou 4 para Amex) e qualquer data futura funcionam em modo sandbox. O nosso <Link href="/cartao-teste" className="text-amber-600 hover:underline">gerador de cartao de teste</Link> ja fornece esses dados automaticamente.</p>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Boas praticas ao testar pagamentos</h2>
           <ol className="list-decimal pl-5 text-gray-600 space-y-2">
@@ -65,7 +65,7 @@ export default function ArtigoCartao() {
           </ol>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Gere cartoes de teste agora</h2>
-          <p className="text-gray-600">Use o <Link href="/cartao-teste" className="text-violet-600 hover:underline">Gerador de Cartao de Teste</Link> do GeradorFacil para criar numeros validos para Visa, Mastercard, Amex, Elo e Hipercard. Os numeros sao gerados com o algoritmo de Luhn, garantindo que passarao na validacao do gateway. 100% gratuito e processado no seu navegador.</p>
+          <p className="text-gray-600">Use o <Link href="/cartao-teste" className="text-amber-600 hover:underline">Gerador de Cartao de Teste</Link> do GeradorFacil para criar numeros validos para Visa, Mastercard, Amex, Elo e Hipercard. Os numeros sao gerados com o algoritmo de Luhn, garantindo que passarao na validacao do gateway. 100% gratuito e processado no seu navegador.</p>
         
         {/* Ferramentas relacionadas */}
         <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
@@ -85,8 +85,8 @@ export default function ArtigoCartao() {
       </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
-          <Link href="/blog/lorem-ipsum-historia-e-alternativas" className="text-violet-600 hover:underline text-sm">← Anterior: Lorem Ipsum</Link>
-          <Link href="/blog/gerar-json-mock-api-desenvolvimento" className="text-violet-600 hover:underline text-sm">Proximo: JSON Mock →</Link>
+          <Link href="/blog/lorem-ipsum-historia-e-alternativas" className="text-amber-600 hover:underline text-sm">← Anterior: Lorem Ipsum</Link>
+          <Link href="/blog/gerar-json-mock-api-desenvolvimento" className="text-amber-600 hover:underline text-sm">Proximo: JSON Mock →</Link>
         </div>
       </div>
     </>

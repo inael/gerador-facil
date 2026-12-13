@@ -115,14 +115,14 @@ export default function DadosJson() {
       }) }} />
       <div className="max-w-3xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <span className="text-gray-700">Dados JSON</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Dados JSON</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Gerador de Dados JSON Online</h1>
         <p className="text-gray-500 mb-6">Defina o schema e gere arrays JSON com dados ficticios para testes, prototipos e desenvolvimento.</p>
         <div className="bg-white rounded-xl shadow-sm border p-6 space-y-4">
           <div className="flex flex-wrap gap-2 mb-2">
             {Object.keys(TEMPLATES).map((t) => (
-              <button key={t} onClick={() => selectTemplate(t)} className={`px-3 py-1 rounded-full text-sm font-medium transition-colors ${template === t ? "bg-violet-600 text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"}`}>
+              <button key={t} onClick={() => selectTemplate(t)} className={`px-3 py-1 rounded-full text-sm font-medium transition-colors ${template === t ? "bg-amber-600 text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"}`}>
                 {t.charAt(0).toUpperCase() + t.slice(1)}
               </button>
             ))}
@@ -130,7 +130,7 @@ export default function DadosJson() {
           <div className="space-y-2">
             <div className="flex items-center justify-between">
               <label className="text-sm font-bold">Campos do Schema</label>
-              <button onClick={addField} className="text-xs bg-violet-100 text-violet-700 px-3 py-1 rounded-full hover:bg-violet-200">+ Campo</button>
+              <button onClick={addField} className="text-xs bg-amber-100 text-amber-700 px-3 py-1 rounded-full hover:bg-amber-200">+ Campo</button>
             </div>
             {schema.map((s, i) => (
               <div key={i} className="flex gap-2 items-center">
@@ -146,14 +146,14 @@ export default function DadosJson() {
             <label className="text-sm font-medium">Quantidade:</label>
             <input type="number" min={1} max={100} value={qty} onChange={(e) => setQty(Number(e.target.value))} className="border rounded-lg px-3 py-2 text-sm w-24" />
           </div>
-          <button onClick={gen} className="w-full bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={gen} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Gerar JSON
           </button>
           {result && (
             <div className="bg-gray-900 rounded-lg p-4">
               <div className="flex justify-between items-center mb-2">
                 <span className="text-sm text-gray-400">{qty} registros gerados</span>
-                <button onClick={copy} className="text-xs bg-violet-600 text-white px-3 py-1 rounded-full hover:bg-violet-700">
+                <button onClick={copy} className="text-xs bg-amber-600 text-white px-3 py-1 rounded-full hover:bg-amber-700">
                   {copied ? "Copiado!" : "Copiar JSON"}
                 </button>
               </div>
@@ -168,8 +168,8 @@ export default function DadosJson() {
           <p>Voce pode escolher entre templates prontos (usuarios, produtos, enderecos, empresas) ou personalizar completamente o schema, adicionando e removendo campos e escolhendo entre 15 tipos de dados diferentes, incluindo UUID, CPF, e-mail, telefone, datas e muito mais.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/dados-ficticios" className="text-violet-600 hover:underline">Gerador de Dados Ficticios Completos</Link></li>
-            <li><Link href="/lorem-ipsum" className="text-violet-600 hover:underline">Gerador de Lorem Ipsum</Link></li>
+            <li><Link href="/dados-ficticios" className="text-amber-600 hover:underline">Gerador de Dados Ficticios Completos</Link></li>
+            <li><Link href="/lorem-ipsum" className="text-amber-600 hover:underline">Gerador de Lorem Ipsum</Link></li>
           </ul>
         </section>
       </div>

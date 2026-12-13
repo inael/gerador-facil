@@ -12,7 +12,7 @@ export default function ArtigoCpf() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <Link href="/blog" className="hover:text-violet-600">Blog</Link> &gt; <span className="text-gray-700">Gerar CPF para Testes</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">Gerar CPF para Testes</span>
         </nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">01/12/2026</time>
@@ -41,13 +41,13 @@ export default function ArtigoCpf() {
           </ul>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">CPF por estado: o que significam os digitos regionais?</h2>
-          <p className="text-gray-600">O nono digito do CPF (antes dos verificadores) indica a regiao fiscal de emissao. Por exemplo: 0 para Rio Grande do Sul, 1 para Distrito Federal/Goias/Mato Grosso/Mato Grosso do Sul/Tocantins, 2 para Amazonas/Para e demais estados do Norte, e assim por diante ate 9 para Parana e Santa Catarina. Nosso <Link href="/gerador-cpf" className="text-violet-600 hover:underline">gerador de CPF</Link> permite selecionar o estado desejado.</p>
+          <p className="text-gray-600">O nono digito do CPF (antes dos verificadores) indica a regiao fiscal de emissao. Por exemplo: 0 para Rio Grande do Sul, 1 para Distrito Federal/Goias/Mato Grosso/Mato Grosso do Sul/Tocantins, 2 para Amazonas/Para e demais estados do Norte, e assim por diante ate 9 para Parana e Santa Catarina. Nosso <Link href="/gerador-cpf" className="text-amber-600 hover:underline">gerador de CPF</Link> permite selecionar o estado desejado.</p>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Importante: uso legal apenas</h2>
           <p className="text-gray-600">CPFs gerados por ferramentas como o GeradorFacil sao matematicamente validos mas nao correspondem a pessoas reais. Usar um CPF gerado para fraude, falsidade ideologica ou cadastros falsos em servicos reais e crime previsto no Codigo Penal brasileiro (Art. 299). Use exclusivamente para fins de desenvolvimento e teste.</p>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Gere CPFs agora mesmo</h2>
-          <p className="text-gray-600">O <Link href="/gerador-cpf" className="text-violet-600 hover:underline">Gerador de CPF do GeradorFacil</Link> permite criar numeros validos instantaneamente, com selecao de estado, formatacao opcional e geracao em lote. Tudo 100% gratuito e processado no seu navegador.</p>
+          <p className="text-gray-600">O <Link href="/gerador-cpf" className="text-amber-600 hover:underline">Gerador de CPF do GeradorFacil</Link> permite criar numeros validos instantaneamente, com selecao de estado, formatacao opcional e geracao em lote. Tudo 100% gratuito e processado no seu navegador.</p>
         
         {/* Ferramentas relacionadas */}
         <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
@@ -67,7 +67,7 @@ export default function ArtigoCpf() {
       </article>
         <MultiAd />
         <div className="mt-8 flex gap-4">
-          <Link href="/blog/dados-ficticios-lgpd-por-que-usar" className="text-violet-600 hover:underline text-sm">Proximo: Dados Ficticios e LGPD →</Link>
+          <Link href="/blog/dados-ficticios-lgpd-por-que-usar" className="text-amber-600 hover:underline text-sm">Proximo: Dados Ficticios e LGPD →</Link>
         </div>
       </div>
     </>

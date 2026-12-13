@@ -52,7 +52,7 @@ export default function LoremIpsum() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <span className="text-gray-700">Lorem Ipsum</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Lorem Ipsum</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Gerador de Lorem Ipsum Online</h1>
         <p className="text-gray-500 mb-6">Gere texto placeholder em Lorem Ipsum, Mussum Ipsum ou portugues brasileiro.</p>
@@ -79,14 +79,14 @@ export default function LoremIpsum() {
               <input type="number" min={1} max={100} value={qty} onChange={(e) => setQty(Number(e.target.value))} className="w-full border rounded-lg px-3 py-2 text-sm" />
             </div>
           </div>
-          <button onClick={gen} className="w-full bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={gen} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Gerar Texto
           </button>
           {result && (
             <div className="bg-gray-50 rounded-lg p-4">
               <div className="flex justify-between items-center mb-2">
                 <span className="text-sm font-medium">{result.split(" ").length} palavras</span>
-                <button onClick={copy} className="text-xs bg-violet-100 text-violet-700 px-3 py-1 rounded-full hover:bg-violet-200">
+                <button onClick={copy} className="text-xs bg-amber-100 text-amber-700 px-3 py-1 rounded-full hover:bg-amber-200">
                   {copied ? "Copiado!" : "Copiar"}
                 </button>
               </div>
@@ -101,8 +101,8 @@ export default function LoremIpsum() {
           <p>Nosso gerador oferece tres variantes: o Lorem Ipsum classico em latim, o Mussum Ipsum (versao humoristica brasileira inspirada no personagem Mussum), e texto em portugues brasileiro para prototipagem de interfaces em PT-BR.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/dados-json" className="text-violet-600 hover:underline">Gerador de Dados JSON</Link></li>
-            <li><Link href="/dados-ficticios" className="text-violet-600 hover:underline">Dados Ficticios Completos</Link></li>
+            <li><Link href="/dados-json" className="text-amber-600 hover:underline">Gerador de Dados JSON</Link></li>
+            <li><Link href="/dados-ficticios" className="text-amber-600 hover:underline">Dados Ficticios Completos</Link></li>
           </ul>
         </section>
       </div>

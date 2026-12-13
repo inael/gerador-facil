@@ -19,7 +19,7 @@ export default function Blog() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <span className="text-gray-700">Blog</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Blog</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Blog GeradorFacil</h1>
         <p className="text-gray-500 mb-8">Artigos sobre geracao de dados, testes de software, privacidade e desenvolvimento.</p>
@@ -28,10 +28,10 @@ export default function Blog() {
             <article key={p.slug} className="bg-white rounded-xl shadow-sm border p-6 hover:shadow-md transition-shadow">
               <time className="text-xs text-gray-400">{new Date(p.date).toLocaleDateString("pt-BR")}</time>
               <h2 className="text-xl font-bold mt-1 mb-2">
-                <Link href={`/blog/${p.slug}`} className="hover:text-violet-600 transition-colors">{p.title}</Link>
+                <Link href={`/blog/${p.slug}`} className="hover:text-amber-600 transition-colors">{p.title}</Link>
               </h2>
               <p className="text-gray-500 text-sm">{p.desc}</p>
-              <Link href={`/blog/${p.slug}`} className="text-violet-600 text-sm font-medium hover:underline mt-2 inline-block">Ler artigo →</Link>
+              <Link href={`/blog/${p.slug}`} className="text-amber-600 text-sm font-medium hover:underline mt-2 inline-block">Ler artigo →</Link>
             </article>
           ))}
         </div>

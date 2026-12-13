@@ -12,7 +12,7 @@ export default function ArtigoLgpd() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <Link href="/blog" className="hover:text-violet-600">Blog</Link> &gt; <span className="text-gray-700">Dados Ficticios e LGPD</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">Dados Ficticios e LGPD</span>
         </nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">28/11/2026</time>
@@ -34,12 +34,12 @@ export default function ArtigoLgpd() {
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Dados ficticios: a solucao segura</h2>
           <p className="text-gray-600">Dados ficticios sao informacoes geradas por algoritmos que imitam a estrutura e formato de dados reais, mas nao correspondem a nenhuma pessoa existente. Como nao sao dados pessoais, nao estao sujeitos a LGPD. Isso elimina completamente o risco regulatorio.</p>
-          <p className="text-gray-600">O <Link href="/" className="text-violet-600 hover:underline">GeradorFacil</Link> oferece diversas ferramentas para gerar dados ficticios realistas:</p>
+          <p className="text-gray-600">O <Link href="/" className="text-amber-600 hover:underline">GeradorFacil</Link> oferece diversas ferramentas para gerar dados ficticios realistas:</p>
           <ul className="list-disc pl-5 text-gray-600 space-y-1">
-            <li><Link href="/gerador-cpf" className="text-violet-600 hover:underline">CPFs ficticios</Link> com digitos verificadores validos</li>
-            <li><Link href="/gerador-cnpj" className="text-violet-600 hover:underline">CNPJs ficticios</Link> para testes de cadastro PJ</li>
-            <li><Link href="/dados-ficticios" className="text-violet-600 hover:underline">Perfis completos</Link> com nome, endereco e telefone</li>
-            <li><Link href="/dados-json" className="text-violet-600 hover:underline">Dados JSON</Link> para popular APIs e bancos de dados</li>
+            <li><Link href="/gerador-cpf" className="text-amber-600 hover:underline">CPFs ficticios</Link> com digitos verificadores validos</li>
+            <li><Link href="/gerador-cnpj" className="text-amber-600 hover:underline">CNPJs ficticios</Link> para testes de cadastro PJ</li>
+            <li><Link href="/dados-ficticios" className="text-amber-600 hover:underline">Perfis completos</Link> com nome, endereco e telefone</li>
+            <li><Link href="/dados-json" className="text-amber-600 hover:underline">Dados JSON</Link> para popular APIs e bancos de dados</li>
           </ul>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Boas praticas para dados de teste</h2>
@@ -55,8 +55,8 @@ export default function ArtigoLgpd() {
         </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
-          <Link href="/blog/como-gerar-cpf-valido-para-testes" className="text-violet-600 hover:underline text-sm">← Anterior: Gerar CPF para Testes</Link>
-          <Link href="/blog/lorem-ipsum-historia-e-alternativas" className="text-violet-600 hover:underline text-sm">Proximo: Lorem Ipsum →</Link>
+          <Link href="/blog/como-gerar-cpf-valido-para-testes" className="text-amber-600 hover:underline text-sm">← Anterior: Gerar CPF para Testes</Link>
+          <Link href="/blog/lorem-ipsum-historia-e-alternativas" className="text-amber-600 hover:underline text-sm">Proximo: Lorem Ipsum →</Link>
         </div>
       </div>
     </>

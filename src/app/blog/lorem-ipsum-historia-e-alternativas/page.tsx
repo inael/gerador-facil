@@ -12,7 +12,7 @@ export default function ArtigoLorem() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <Link href="/blog" className="hover:text-violet-600">Blog</Link> &gt; <span className="text-gray-700">Lorem Ipsum</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">Lorem Ipsum</span>
         </nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">25/11/2026</time>
@@ -45,12 +45,12 @@ export default function ArtigoLorem() {
           </ul>
 
           <h2 className="text-xl font-bold text-gray-900 mt-6">Gere texto placeholder agora</h2>
-          <p className="text-gray-600">O <Link href="/lorem-ipsum" className="text-violet-600 hover:underline">Gerador de Lorem Ipsum do GeradorFacil</Link> oferece as tres variantes em um so lugar: Lorem Ipsum classico, Mussum Ipsum e texto em portugues brasileiro. Voce pode escolher entre paragrafos, frases ou palavras, e copiar o resultado com um clique. Tudo gratuito e sem cadastro.</p>
+          <p className="text-gray-600">O <Link href="/lorem-ipsum" className="text-amber-600 hover:underline">Gerador de Lorem Ipsum do GeradorFacil</Link> oferece as tres variantes em um so lugar: Lorem Ipsum classico, Mussum Ipsum e texto em portugues brasileiro. Voce pode escolher entre paragrafos, frases ou palavras, e copiar o resultado com um clique. Tudo gratuito e sem cadastro.</p>
         </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
-          <Link href="/blog/dados-ficticios-lgpd-por-que-usar" className="text-violet-600 hover:underline text-sm">← Anterior: LGPD</Link>
-          <Link href="/blog/cartao-teste-gateway-pagamento" className="text-violet-600 hover:underline text-sm">Proximo: Cartao de Teste →</Link>
+          <Link href="/blog/dados-ficticios-lgpd-por-que-usar" className="text-amber-600 hover:underline text-sm">← Anterior: LGPD</Link>
+          <Link href="/blog/cartao-teste-gateway-pagamento" className="text-amber-600 hover:underline text-sm">Proximo: Cartao de Teste →</Link>
         </div>
       </div>
     </>

@@ -66,7 +66,7 @@ export default function CartaoTeste() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <span className="text-gray-700">Cartao de Teste</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Cartao de Teste</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Gerador de Cartao de Credito para Testes</h1>
         <p className="text-gray-500 mb-6">Numeros de cartao validos pelo algoritmo de Luhn. Nao funcionam para compras reais.</p>
@@ -83,7 +83,7 @@ export default function CartaoTeste() {
               {Object.keys(BRANDS).map((b) => <option key={b}>{b}</option>)}
             </select>
           </div>
-          <button onClick={generate} className="w-full bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={generate} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Gerar Cartao
           </button>
           {card && (
@@ -111,8 +111,8 @@ export default function CartaoTeste() {
           <p>Cada bandeira tem prefixos especificos: Visa comeca com 4, Mastercard com 51-55, Amex com 34 ou 37. O gerador respeita esses padroes para simular cenarios realistas de teste.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/gerador-cpf" className="text-violet-600 hover:underline">Gerador de CPF</Link></li>
-            <li><Link href="/dados-ficticios" className="text-violet-600 hover:underline">Dados Ficticios Completos</Link></li>
+            <li><Link href="/gerador-cpf" className="text-amber-600 hover:underline">Gerador de CPF</Link></li>
+            <li><Link href="/dados-ficticios" className="text-amber-600 hover:underline">Dados Ficticios Completos</Link></li>
           </ul>
         </section>
       </div>

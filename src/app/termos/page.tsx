@@ -4,7 +4,7 @@ export default function Termos() {
   return (
     <div className="max-w-2xl mx-auto px-4 py-10">
       <nav className="text-sm text-gray-500 mb-4">
-        <Link href="/" className="hover:text-violet-600">Home</Link> &gt; <span className="text-gray-700">Termos de Uso</span>
+        <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Termos de Uso</span>
       </nav>
       <h1 className="text-3xl font-bold mb-6">Termos de Uso</h1>
       <div className="prose max-w-none text-gray-600 space-y-4 text-sm">
@@ -37,7 +37,7 @@ export default function Termos() {
         <h2 className="text-lg font-bold text-gray-900">7. Propriedade Intelectual</h2>
         <p>Todo o conteudo do site, incluindo codigo-fonte, design e textos, e protegido por direitos autorais. E proibida a reproducao sem autorizacao.</p>
         <h2 className="text-lg font-bold text-gray-900">8. Contato</h2>
-        <p>Duvidas: <span className="text-violet-600">contato@geradorfacil.com.br</span></p>
+        <p>Duvidas: <span className="text-amber-600">contato@geradorfacil.com.br</span></p>
       </div>
     </div>
   );
