@@ -46,6 +46,7 @@ export const metadata: Metadata = {
     canonical: "https://gerador.itbooster.com.br",
     languages: { "pt-BR": "https://gerador.itbooster.com.br" },
   },
+  icons: { icon: "/favicon.svg" },
 };
 
 const organizationJsonLd = {
