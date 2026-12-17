@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gerador-facil.pages.dev/sitemap.xml
+Sitemap: https://gerador.itbooster.com.br/sitemap.xml
